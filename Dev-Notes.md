@@ -1,3 +1,6 @@
+To run a basic node server that serves up the code once and does not respond to file changes:  
+`node src/app`  
+
 To run frontend server that works like spring (assuming nodemon is installed - I installed it globally on my machine):  
 `nodemon src/app`  
 
