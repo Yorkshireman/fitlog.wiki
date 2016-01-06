@@ -11,7 +11,9 @@ To run both together effectively:
 2. In another tab `node-inspector` and copy/paste the given url into a browser window.  
 - The server will now serve the app on port 3000 (and update with any file changes) and the debugger will run in the other, already opened, tab. Leave the inspector running in that console tab.  
   
-Breakpoints can be manually added in the Inspector, or they can added in the code simply by writing `debugger;` on its own line anywhere in the code.
+Breakpoints can be manually added in the Inspector, or they can added in the code simply by writing `debugger;` on its own line anywhere in the code.  
+
+The main feature of this method of debugging is that you can open the console (on the Node Inspector page) and inspect the scope's variables.
 
  
 
