@@ -1,3 +1,3 @@
-To run frontend server that works like spring:  
+To run frontend server that works like spring (assuming nodemon is installed - I installed it globally on my machine):  
 `nodemon src/app`  
 
